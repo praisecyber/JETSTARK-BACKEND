@@ -57,7 +57,7 @@ async function start() {
   if (!process.env.JWT_SECRET) throw new Error('Missing JWT_SECRET in backend/.env');
 
   app.listen(PORT, () => {
-    console.log(`\n🚀 JetBrack API v2.0 running at http://localhost:${PORT}`);
+    console.log(`\n🚀 JetStark API v2.0 running at http://localhost:${PORT}`);
     console.log(`   Allowed origins: ${allowedOrigins.join(', ')}`);
   });
 
